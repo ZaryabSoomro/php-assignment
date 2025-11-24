@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400&display=swap');
+
+h1,
+h4,
+h5 {
+    font-family: 'Playfair Display', serif;
+}
+p {
+    font-family: 'Open Sans', sans-serif;
+    color: lightslategray;
+}
+.navbar {
+    background: rgba(20, 20, 20, 0.9);
+}
+#logo {
+    border: 3px solid #b88e58;
+    width: 100px;
+    font-family: 'Cinzel', serif;
+    color: white;
+}
+.nav-link {
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+}
+.nav-link:hover {
+    color: #b88e58;
+}
+.navbar-toggler {
+    border: 2px solid white;
+}
+.carousel {
+    height: 100vh;
+}
+.carousel-inner {
+    height: 100vh;
+}
+.carousel-item img {
+    height: 100vh;
+}
+.carousel-caption {
+    top: 60%;
+    color: white;
+    text-shadow: 2px 2px 5px #b88e58;
+}
+#portfolio img{
+    border: 2px solid #b88e58;
+}
+.card {
+    border: 1px solid #b88e58;
+}
+#gallery img {
+    cursor: pointer;
+    border: 2px solid #b88e58;
+}
+#footer i{
+    cursor: pointer;
+    transition: ease-out 0.3s;
+}
+#footer i:hover{
+    transform: scale(1.2);
+    color: #b88e58;
+}
+.btn{
+    border: 1px solid #b88e58;
+    background-color: white;
+    color: #b88e58;
+}
+.btn:hover{
+    background-color: #b88e58;
+    color: white;
+}
+::selection {
+    background-color: black;
+    color: #b88e58;
+}
